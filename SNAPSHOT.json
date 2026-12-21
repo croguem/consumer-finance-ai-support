@@ -1,0 +1,36 @@
+{
+  "commits": 113,
+  "components": {
+    "Assets": 48,
+    "Automated QA and tests": 48,
+    "Backend and services": 70,
+    "Configuration and data": 57,
+    "Core logic": 3,
+    "Documentation": 32,
+    "Native client": 16,
+    "Web interface": 1
+  },
+  "date": "2026-12-21",
+  "extensions": {
+    ".csv": 4,
+    ".js": 1,
+    ".json": 34,
+    ".md": 32,
+    ".pbxproj": 1,
+    ".plist": 3,
+    ".py": 8,
+    ".sh": 3,
+    ".sql": 7,
+    ".swift": 38,
+    ".ts": 48,
+    ".txt": 19,
+    ".xcprivacy": 1,
+    ".xctestplan": 2,
+    "Assets": 48,
+    "Other": 26
+  },
+  "files": 275,
+  "scope": "Latest committed tree per repository. Commit totals cover all backed-up branches. Components are estimated by file type and location.",
+  "test_cases": 507,
+  "test_suites": 34
+}
